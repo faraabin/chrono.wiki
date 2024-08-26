@@ -1,6 +1,3 @@
-![متن چپ_s](https://github.com/user-attachments/assets/c8c1aaca-0f75-4dc4-8109-ad7f5a653825)
-
-
 <div dir="rtl">
 
 # ماژول کرونو
